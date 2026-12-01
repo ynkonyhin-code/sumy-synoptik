@@ -1,4 +1,9 @@
 {
+ "oblast": {
+  "detail": "",
+  "title": "Сумщина: прогноз на день",
+  "ts": "22:23"
+ },
  "weather": {
   "detail": "режим: morning",
   "title": "Погода на день",
