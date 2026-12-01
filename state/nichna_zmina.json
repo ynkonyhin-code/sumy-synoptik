@@ -1,11 +1,10 @@
 {
- "done": [
-  "evening"
- ],
- "evening_index": 1,
- "last_post_at": "2026-11-30T23:15:46.354959+02:00",
+ "done": [],
+ "last_post_at": null,
  "morning": null,
- "night": "2026-11-30",
+ "night": "2026-12-01",
  "recent": [],
- "skip": {}
+ "skip": {
+  "12:00": "нічого публікувати за розкладом"
+ }
 }
