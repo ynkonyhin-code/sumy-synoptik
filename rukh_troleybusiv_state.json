@@ -1,9 +1,9 @@
 {
-  "last_post_id": 7352,
-  "last_status": "restoring",
-  "last_sent_ts": 1795790474.6724186,
+  "last_post_id": 7355,
+  "last_status": "delay",
+  "last_sent_ts": 1796583578.0683715,
   "last_variant": {
-    "sad": "fog",
+    "sad": "storm",
     "happy": "rainbow"
   }
 }
