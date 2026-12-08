@@ -1,10 +1,12 @@
 {
  "done": [
-  "evening"
+  "evening",
+  "morning"
  ],
  "evening_index": 1,
- "last_post_at": "2026-12-07T23:44:31.478676+02:00",
+ "last_post_at": "2026-12-08T09:18:35.644649+02:00",
  "morning": null,
+ "morning_index": 1,
  "night": "2026-12-07",
  "recent": [],
  "skip": {}
