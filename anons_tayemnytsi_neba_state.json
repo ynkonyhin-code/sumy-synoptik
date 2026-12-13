@@ -1,6 +1,5 @@
 {
   "done": [
-    "2026-11-02-morning",
     "2026-11-02-evening",
     "2026-11-03-morning",
     "2026-11-03-evening",
@@ -9,8 +8,9 @@
     "2026-11-05-morning",
     "2026-12-01-morning",
     "2026-12-10-morning",
-    "2026-12-12-evening"
+    "2026-12-12-evening",
+    "2026-12-13-morning"
   ],
-  "last_message_id": 2344,
-  "next_image": 1
+  "last_message_id": 2348,
+  "next_image": 2
 }
