@@ -1,11 +1,13 @@
 {
  "done": [
   "evening",
-  "m2"
+  "m2",
+  "morning"
  ],
  "evening_index": 1,
- "last_post_at": "2026-12-18T03:25:08.705662+02:00",
+ "last_post_at": "2026-12-18T09:07:32.142929+02:00",
  "morning": null,
+ "morning_index": 1,
  "night": "2026-12-17",
  "recent": [
   "legend:Дідух"
