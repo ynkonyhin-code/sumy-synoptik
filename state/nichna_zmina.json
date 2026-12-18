@@ -1,24 +1,10 @@
 {
- "done": [
-  "evening",
-  "m2",
-  "morning"
- ],
- "evening_index": 1,
- "last_post_at": "2026-12-18T09:07:32.142929+02:00",
+ "done": [],
+ "last_post_at": null,
  "morning": null,
- "morning_index": 1,
- "night": "2026-12-17",
- "recent": [
-  "legend:Дідух"
- ],
+ "night": "2026-12-18",
+ "recent": [],
  "skip": {
-  "13:57": "нічого публікувати за розкладом"
- },
- "spoken": [
-  [
-   "🦉",
-   "Дідух"
-  ]
- ]
+  "16:01": "нічого публікувати за розкладом"
+ }
 }
