@@ -1,11 +1,13 @@
 {
  "done": [
   "evening",
-  "m2"
+  "m2",
+  "morning"
  ],
  "evening_index": 1,
- "last_post_at": "2026-12-19T02:56:31.428210+02:00",
+ "last_post_at": "2026-12-19T08:04:49.619022+02:00",
  "morning": null,
+ "morning_index": 1,
  "night": "2026-12-18",
  "recent": [
   "legend:Змії й Воздвиження"
