@@ -1,9 +1,9 @@
 {
-  "last_post_id": 7619,
-  "last_status": "delay",
-  "last_sent_ts": 1798864043.1231284,
+  "last_post_id": 7626,
+  "last_status": "suspended",
+  "last_sent_ts": 1798890068.7516315,
   "last_variant": {
-    "sad": "rain",
+    "sad": "night",
     "happy": "rainbow"
   }
 }
